@@ -7,7 +7,6 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
 var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
-var _a;
 import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn } from 'typeorm';
 import { Currency } from '../../common/enums/currency.enum.js';
 import { TransactionStatus } from '../../common/enums/currency.enum.js';
@@ -26,8 +25,8 @@ __decorate([
     __metadata("design:type", String)
 ], Transaction.prototype, "id", void 0);
 __decorate([
-    Column({ type: 'decimal', unique: true }),
-    __metadata("design:type", Number)
+    Column({ type: 'varchar', length: 50, unique: true }),
+    __metadata("design:type", String)
 ], Transaction.prototype, "reference_code", void 0);
 __decorate([
     Column({ type: 'varchar', length: 100 }),
@@ -35,11 +34,11 @@ __decorate([
 ], Transaction.prototype, "type", void 0);
 __decorate([
     Column({ type: 'varchar', length: 100 }),
-    __metadata("design:type", typeof (_a = typeof TransactionStatus !== "undefined" && TransactionStatus) === "function" ? _a : Object)
+    __metadata("design:type", String)
 ], Transaction.prototype, "status", void 0);
 __decorate([
-    Column({ type: 'decimal' }),
-    __metadata("design:type", Number)
+    Column({ type: 'decimal', precision: 19, scale: 4 }),
+    __metadata("design:type", String)
 ], Transaction.prototype, "amount", void 0);
 __decorate([
     Column({ type: 'varchar', length: 100 }),

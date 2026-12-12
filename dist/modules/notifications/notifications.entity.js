@@ -39,7 +39,7 @@ __decorate([
     __metadata("design:type", String)
 ], Notification.prototype, "message", void 0);
 __decorate([
-    Column({ type: 'boolean' }),
+    Column({ type: 'bit', default: false }),
     __metadata("design:type", Boolean)
 ], Notification.prototype, "is_read", void 0);
 __decorate([

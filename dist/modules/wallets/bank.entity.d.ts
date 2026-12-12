@@ -3,7 +3,7 @@ export declare class Bank {
     id: string;
     bank_name: string;
     account_holder_name: string;
-    balance: number;
+    balance: string;
     currency: Currency;
     created_at: Date;
 }

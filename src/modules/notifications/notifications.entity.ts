@@ -18,7 +18,7 @@ export class Notification{
     title:string;
     @Column({type:'varchar',length:50})
     message:string;
-    @Column({type:'boolean'})
+    @Column({type: 'bit', default: false})
     is_read:boolean
     @CreateDateColumn()
     created_at:Date

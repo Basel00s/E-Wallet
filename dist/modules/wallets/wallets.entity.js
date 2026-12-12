@@ -21,8 +21,8 @@ __decorate([
     __metadata("design:type", String)
 ], Wallet.prototype, "id", void 0);
 __decorate([
-    Column({ type: 'decimal' }),
-    __metadata("design:type", Number)
+    Column({ type: 'decimal', precision: 19, scale: 4, default: '0.0000' }),
+    __metadata("design:type", String)
 ], Wallet.prototype, "balance", void 0);
 __decorate([
     Column({ type: 'varchar', length: 10 }),
