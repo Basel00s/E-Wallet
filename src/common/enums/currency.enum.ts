@@ -24,4 +24,9 @@ export enum NotificationChannel {
     SMS = 'SMS',
     PUSH = 'PUSH',
 }
+export enum NotificationType {
+    OTP = 'OTP',
+    DEPOSIT_ALERT = 'DEPOSIT_ALERT',
+    TRANSFER_ALERT = 'TRANSFER_ALERT',
+}
 

@@ -28,4 +28,10 @@ export var NotificationChannel;
     NotificationChannel["SMS"] = "SMS";
     NotificationChannel["PUSH"] = "PUSH";
 })(NotificationChannel || (NotificationChannel = {}));
+export var NotificationType;
+(function (NotificationType) {
+    NotificationType["OTP"] = "OTP";
+    NotificationType["DEPOSIT_ALERT"] = "DEPOSIT_ALERT";
+    NotificationType["TRANSFER_ALERT"] = "TRANSFER_ALERT";
+})(NotificationType || (NotificationType = {}));
 //# sourceMappingURL=currency.enum.js.map

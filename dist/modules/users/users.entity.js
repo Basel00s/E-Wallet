@@ -61,7 +61,7 @@ __decorate([
     __metadata("design:type", Date)
 ], User.prototype, "updated_at", void 0);
 User = __decorate([
-    Entity('users')
+    Entity('Users')
 ], User);
 export { User };
 //# sourceMappingURL=users.entity.js.map

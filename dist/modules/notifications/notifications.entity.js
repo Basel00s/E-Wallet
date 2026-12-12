@@ -8,7 +8,7 @@ var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
 import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn } from 'typeorm';
-import { NotificationChannel, TransactionType } from '../../common/enums/currency.enum.js';
+import { NotificationChannel, NotificationType } from '../../common/enums/currency.enum.js';
 let Notification = class Notification {
     id;
     type;
@@ -35,7 +35,7 @@ __decorate([
     __metadata("design:type", String)
 ], Notification.prototype, "title", void 0);
 __decorate([
-    Column({ type: 'varchar', length: 50 }),
+    Column({ type: 'varchar', length: 500 }),
     __metadata("design:type", String)
 ], Notification.prototype, "message", void 0);
 __decorate([

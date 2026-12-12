@@ -1,7 +1,7 @@
-import { NotificationChannel, TransactionType } from '../../common/enums/currency.enum.js';
+import { NotificationChannel, NotificationType } from '../../common/enums/currency.enum.js';
 export declare class Notification {
     id: string;
-    type: TransactionType;
+    type: NotificationType;
     channel: NotificationChannel;
     title: string;
     message: string;
