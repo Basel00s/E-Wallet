@@ -8,7 +8,7 @@ import {
 import { Currency } from '../../common/enums/currency.enum.js';
 import {TransactionStatus} from  '../../common/enums/currency.enum.js';
 import { TransactionType } from '../../common/enums/currency.enum.js';
-@Entity('Transaction')
+@Entity('transactions')
 export class Transaction{
     @PrimaryGeneratedColumn('uuid')
     id:string

@@ -49,7 +49,7 @@ __decorate([
     __metadata("design:type", Date)
 ], Transaction.prototype, "created_at", void 0);
 Transaction = __decorate([
-    Entity('Transaction')
+    Entity('transactions')
 ], Transaction);
 export { Transaction };
 //# sourceMappingURL=transaction.entity.js.map

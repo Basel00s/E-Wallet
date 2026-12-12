@@ -5,7 +5,7 @@ import {
     CreateDateColumn,
     UpdateDateColumn
 } from 'typeorm';
-@Entity('Users')
+@Entity('users')
 export class User {
     @PrimaryGeneratedColumn('uuid')
     id:string;

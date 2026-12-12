@@ -5,7 +5,7 @@ import {
     CreateDateColumn,
 } from 'typeorm';
 import { Currency } from '../../common/enums/currency.enum.js';
-@Entity('Bank')
+@Entity('banks')
 export class Bank {
     @PrimaryGeneratedColumn('uuid')
     id: string

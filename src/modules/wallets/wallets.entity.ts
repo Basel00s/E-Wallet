@@ -6,7 +6,7 @@ import {
     UpdateDateColumn
 } from 'typeorm';
 import { Currency } from '../../common/enums/currency.enum.js';
-@Entity('Wallet')
+@Entity('wallets')
 export class Wallet{
     @PrimaryGeneratedColumn('uuid')
     id:string;

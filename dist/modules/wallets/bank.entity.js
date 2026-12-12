@@ -42,7 +42,7 @@ __decorate([
     __metadata("design:type", Date)
 ], Bank.prototype, "created_at", void 0);
 Bank = __decorate([
-    Entity('Bank')
+    Entity('banks')
 ], Bank);
 export { Bank };
 //# sourceMappingURL=bank.entity.js.map

@@ -37,7 +37,7 @@ __decorate([
     __metadata("design:type", Date)
 ], Wallet.prototype, "updated_at", void 0);
 Wallet = __decorate([
-    Entity('Wallet')
+    Entity('wallets')
 ], Wallet);
 export { Wallet };
 //# sourceMappingURL=wallets.entity.js.map

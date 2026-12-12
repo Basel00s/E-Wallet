@@ -9,7 +9,7 @@ export const dataSourceOptions = {
     database: process.env.DB_NAME || 'ewallet',
     entities: [import.meta.dirname + '/../**/*.entity{.ts,.js}'],
     migrations: [import.meta.dirname + '/../database/migrations/*{.ts,.js}'],
-    synchronize: true,
+    synchronize: false,
     options: {
         encrypt: true,
         trustServerCertificate: true,

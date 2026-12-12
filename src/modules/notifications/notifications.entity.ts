@@ -6,7 +6,7 @@ import {
     UpdateDateColumn
 } from 'typeorm';
 import { NotificationChannel, NotificationType } from '../../common/enums/currency.enum.js';
-@Entity('Notification')
+@Entity('notifications')
 export class Notification{
     @PrimaryGeneratedColumn('uuid')
     id:string

@@ -47,7 +47,7 @@ __decorate([
     __metadata("design:type", Date)
 ], Notification.prototype, "created_at", void 0);
 Notification = __decorate([
-    Entity('Notification')
+    Entity('notifications')
 ], Notification);
 export { Notification };
 //# sourceMappingURL=notifications.entity.js.map
