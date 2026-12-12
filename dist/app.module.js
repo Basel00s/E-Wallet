@@ -11,11 +11,21 @@ import { AuthModule } from './modules/auth/auth.module.js';
 import { NotificationsModule } from './modules/notifications/notifications.module.js';
 import { UsersModule } from './modules/users/users.module.js';
 import { WalletsModule } from './modules/wallets/wallets.module.js';
+import { TypeOrmModule } from '@nestjs/typeorm';
+import { dataSourceOptions } from './config/data.source.js';
+import { ConfigModule } from '@nestjs/config';
 let AppModule = class AppModule {
 };
 AppModule = __decorate([
     Module({
-        imports: [AuthModule, NotificationsModule, UsersModule, WalletsModule],
+        imports: [
+            AuthModule,
+            NotificationsModule,
+            UsersModule,
+            WalletsModule,
+            TypeOrmModule.forRoot(dataSourceOptions),
+            ConfigModule.forRoot({ isGlobal: true })
+        ],
         controllers: [AppController],
         providers: [AppService],
     })

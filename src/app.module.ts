@@ -6,7 +6,7 @@ import { NotificationsModule } from './modules/notifications/notifications.modul
 import { UsersModule } from './modules/users/users.module.js';
 import { WalletsModule } from './modules/wallets/wallets.module.js';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { DataSourceOptions } from './config/data.source.js';
+import { dataSourceOptions } from './config/data.source.js';
 import { ConfigModule } from '@nestjs/config';
 @Module({
   imports: [
@@ -14,8 +14,8 @@ import { ConfigModule } from '@nestjs/config';
     NotificationsModule,
     UsersModule,
     WalletsModule,
-    TypeOrmModule.forRoot(DataSourceOptions),
-    ConfigModule.forRoot(DataSourceOptions)
+    TypeOrmModule.forRoot(dataSourceOptions),
+    ConfigModule.forRoot({isGlobal :true})
   ],
   controllers: [AppController],
   providers: [AppService],
