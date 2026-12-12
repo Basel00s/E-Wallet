@@ -8,9 +8,9 @@ export const dataSourceOptions: DataSourceOptions = {
     username: process.env.DB_USERNAME || 'sa',
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME || 'ewallet',
-    entities: [__dirname + '/../**/*.entity{.ts,.js}'],
-    migrations: [__dirname + '/../database/migrations/*{.ts,.js}'],
-    synchronize: false,
+    entities: [import.meta.dirname + '/../**/*.entity{.ts,.js}'],
+    migrations: [import.meta.dirname + '/../database/migrations/*{.ts,.js}'],
+    synchronize:true,
     options: {
         encrypt: true,
         trustServerCertificate: true,
